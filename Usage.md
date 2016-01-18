@@ -1,4 +1,4 @@
-# To tests for more assignments:
+# To create tests for more assignments:
 
 ## Step 1:
 
